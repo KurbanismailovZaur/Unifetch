@@ -1,0 +1,38 @@
+{
+  "name": "com.codomaster.unifetch",
+  "displayName": "Unifetch",
+  "version": "1.0.0",
+  "unity": "6000.7",
+  "unityRelease": "0f1",
+  "description": "Typed remote configuration for Unity. Set local defaults, plug in a remote service, cache successful fetches and inspect overrides with optional Unibugger controls.",
+  "category": "Tools",
+  "license": "MIT",
+  "author": {
+    "name": "Codomaster",
+    "email": "codomaster.me@gmail.com",
+    "url": "https://codomaster.tilda.ws/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KurbanismailovZaur/Unifetch.git"
+  },
+  "documentationUrl": "https://app.notion.com/p/mashabela/Unifetch-443b35befbee809485a4d84614730676",
+  "changelogUrl": "https://github.com/KurbanismailovZaur/Unifetch/blob/v1.0.0/CHANGELOG.md",
+  "licensesUrl": "https://github.com/KurbanismailovZaur/Unifetch/blob/v1.0.0/LICENSE.md",
+  "keywords": ["unity", "remote-config", "firebase", "configuration", "cache", "unibugger"],
+  "samples": [
+    {
+      "displayName": "Quick Start",
+      "description": "Try a local source and overrides without a network or SDK.",
+      "path": "Samples~/QuickStart"
+    },
+    {
+      "displayName": "Firebase Remote Config",
+      "description": "Optional adapter. Install the Firebase Remote Config Unity SDK before importing.",
+      "path": "Samples~/Firebase"
+    }
+  ],
+  "dependencies": {
+    "com.unity.modules.jsonserialize": "1.0.0"
+  }
+}

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5801c0edd560a4f2d9cb69e9d02a123e, type: 3}
+  m_Name: UnifetchSample
+  m_EditorClassIdentifier: Unifetch::Unifetch.UnifetchConfig
+  _fetchEnabled: 1
+  _cacheId: com.codomaster.unifetch.quickstart
+  _debug:
+    _minimumIntervalSeconds: 0
+    _timeoutSeconds: 10
+  _release:
+    _minimumIntervalSeconds: 43200
+    _timeoutSeconds: 10
+  _entries:
+  - _key: welcome
+    _type: 0
+    _value: Welcome to the island!
+  - _key: lives
+    _type: 2
+    _value: 3
+  - _key: shop_bonus
+    _type: 3
+    _value: 1.2
+  - _key: login_gift
+    _type: 4
+    _value: '{"coins":50,"gems":2}'
+  - _key: event_enabled
+    _type: 1
+    _value: false
+  - _key: level_seed
+    _type: 5
+    _value: AQID

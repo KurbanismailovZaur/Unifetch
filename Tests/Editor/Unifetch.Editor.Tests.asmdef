@@ -1,0 +1,8 @@
+{
+  "name": "Unifetch.Editor.Tests",
+  "rootNamespace": "Unifetch.Tests",
+  "references": ["Unifetch"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

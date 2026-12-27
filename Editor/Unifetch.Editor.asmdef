@@ -1,0 +1,6 @@
+{
+  "name": "Unifetch.Editor",
+  "rootNamespace": "Unifetch.Editor",
+  "references": ["Unifetch"],
+  "includePlatforms": ["Editor"]
+}

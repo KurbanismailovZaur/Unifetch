@@ -1,0 +1,13 @@
+{
+  "name": "Unifetch.Unibugger",
+  "rootNamespace": "Unifetch",
+  "references": ["Unifetch", "Unibugger"],
+  "defineConstraints": ["UNIFETCH_UNIBUGGER"],
+  "versionDefines": [
+    {
+      "name": "com.codomaster.unibugger",
+      "expression": "1.1.0",
+      "define": "UNIFETCH_UNIBUGGER"
+    }
+  ]
+}

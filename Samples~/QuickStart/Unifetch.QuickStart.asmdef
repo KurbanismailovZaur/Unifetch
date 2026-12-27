@@ -1,0 +1,12 @@
+{
+  "name": "Unifetch.QuickStart",
+  "rootNamespace": "Unifetch.Samples",
+  "references": ["Unifetch", "Unifetch.Unibugger"],
+  "versionDefines": [
+    {
+      "name": "com.codomaster.unibugger",
+      "expression": "1.1.0",
+      "define": "UNIFETCH_SAMPLE_UNIBUGGER"
+    }
+  ]
+}
