@@ -105,9 +105,9 @@ The service can still throttle requests. A native operation may continue after U
 
 Server-only keys are exposed as strings. Each success replaces the entire fetched layer. A missing remote key falls back to its local value. A successful empty dictionary removes all fetched keys. A malformed typed value rejects the entire new snapshot.
 
-- `Success` means the snapshot was applied. `Cached` means the minimum interval has not elapsed. A second request while one is running returns `Busy`.
+- `Ready` means the client has no cached snapshot. `Fetching` indicates an active request. A second call returns `Busy`. `Success` means the new snapshot was applied. At startup, `Status == FetchStatus.Cached` means a saved snapshot was restored, regardless of age. When `FetchAsync()` returns `Cached`, it skipped the request because the minimum interval has not elapsed.
 - `LocalOnly` skips the source and ignores the fetched layer. `NoSource` leaves local and previously cached values available.
-- `Failed`, `TimedOut` and `Cancelled` preserve the last valid data. Check `Status`, `LastFetchUtc`, `LastError` and `StorageError`. A disk write can fail after new values are already available in memory.
+- `Failed`, `TimedOut` and `Cancelled` preserve the last valid data. Check `Status`, `LastFetchUtc`, `LastError` and `StorageError`. A disk write can fail after new values are already available in memory. If the device cannot save the reset, the previous cache or a pending local-only launch may reappear on restart.
 
 The default store writes a JSON file under `Application.persistentDataPath/Unifetch`. Do not store secrets in client configuration. To change the storage location, pass an `IConfigStorage` instance as the third constructor argument. Its `Read` returns the saved string or null. `Write` replaces that string and `Clear` removes it.
 
